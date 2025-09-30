@@ -1,0 +1,9 @@
+# Site settings
+title: Manoj Gurung
+author: Manoj Gurung
+
+# Build settings
+theme: jekyll-theme-minima
+
+plugins:
+  - jekyll-seo-tag
