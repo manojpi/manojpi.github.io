@@ -3,7 +3,8 @@ title: Manoj Gurung
 author: Manoj Gurung
 
 # Build settings
-theme: jekyll-theme-minima
+remote_theme: "jekyll/minima@b3385fe"
 
 plugins:
   - jekyll-seo-tag
+  
