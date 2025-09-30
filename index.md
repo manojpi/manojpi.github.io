@@ -1,4 +1,4 @@
-# Manoj Gurung
+
 
 I'm a Computer Science student at Fisk University and a Software Engineer with internship experience at Microsoft and Amazon. I'm passionate about building scalable systems, machine learning, and making technology accessible.
 
@@ -14,6 +14,7 @@ Currently working on AI/ML projects including RAG systems and neural networks fr
 *May 2025 - July 2025 | Redmond, WA*  
 Reduced SharePoint Online document recovery latency from 14 days to 1 day. Built failover mechanisms for distributed systems handling document deduplication. Resolved live-site issues eliminating 60,000+ errors per deployment unit.
 
+**Microsoft** - Software Engineer Intern 
 *May 2024 - July 2024 | Redmond, WA*  
 Built background maintenance jobs managing lifecycle of 10+ trillion documents. Optimized SQL operations removing 1M+ stale records. Fixed production localization issues affecting 190M+ OneDrive and SharePoint users.
 
