@@ -1,6 +1,8 @@
 # Site settings
 title: Manoj Gurung
 author: Manoj Gurung
+url: "https://manojgrg.com.np"
+baseurl: ""
 
 # Build settings
 remote_theme: "jekyll/minima@b3385fe"
